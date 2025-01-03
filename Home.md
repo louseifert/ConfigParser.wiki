@@ -1,4 +1,6 @@
-# ConfigParser is a handful of classes designed to make parsing configuration files and command line arguments straight forward presenting a consistent interface with a few security controls to the programmer.
+### # ConfigParser is a handful of classes designed to make parsing configuration files and command line arguments straight forward presenting a consistent interface with a few security controls to the programmer.
+
+https://louseifert.github.io/ConfigParser/
 
 test_parser.cpp has the following test coverage.
 ## ConfigParser simplified usage:
@@ -23,7 +25,7 @@ test_parser.cpp has the following test coverage.
 	#flags have no section, a section head overrides the previous section head
 
 	#The clp flags for the same thing woutd be -flag_switch -SectionHead.variable1=value
-
+### [Documentation](https://louseifert.github.io/ConfigParser/)
 ------------------------------------------------------------------------------
                            GCC Code Coverage Report
 Directory: .
